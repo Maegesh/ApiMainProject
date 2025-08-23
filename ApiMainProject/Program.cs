@@ -16,10 +16,10 @@ builder.Services.AddControllers();
 // Learn more about configuring Swagger/OpenAPI at https://aka.ms/aspnetcore/swashbuckle
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
-builder.Services.AddScoped<FlightRepo>();
-builder.Services.AddScoped<UserRepo, UserRepo>();
-builder.Services.AddScoped<TicketRepo, TicketRepo>();
-builder.Services.AddScoped<PassengerRepo, PassengerRepo>();
+builder.Services.AddScoped<IFlight,FlightRepo>();
+builder.Services.AddScoped<IUser, UserRepo>();
+builder.Services.AddScoped<ITicket, TicketRepo>();
+builder.Services.AddScoped<IPassenger, PassengerRepo>();
 builder.Services.AddScoped<FlightService>();
 builder.Services.AddScoped<PassengerService>();
 builder.Services.AddScoped<TicketService>();

@@ -174,3 +174,4 @@ C:\Users\lithe\Source\Repos\ApiMainProject\ApiMainProject\obj\Debug\net8.0\refin
 C:\Users\lithe\Source\Repos\ApiMainProject\ApiMainProject\obj\Debug\net8.0\ApiMainProject.pdb
 C:\Users\lithe\Source\Repos\ApiMainProject\ApiMainProject\obj\Debug\net8.0\ApiMainProject.genruntimeconfig.cache
 C:\Users\lithe\Source\Repos\ApiMainProject\ApiMainProject\obj\Debug\net8.0\ref\ApiMainProject.dll
+C:\Users\lithe\Source\Repos\ApiMainProject\ApiMainProject\obj\Debug\net8.0\ApiMainProject.sourcelink.json

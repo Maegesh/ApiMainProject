@@ -1,4 +1,5 @@
-﻿using ApiMainProject.Models;
+﻿using ApiMainProject.Interface;
+using ApiMainProject.Models;
 using ApiMainProject.Repositories;
 using Microsoft.AspNetCore.Mvc;
 
@@ -6,12 +7,13 @@ namespace ApiMainProject.Services
 {
     public class FlightService
     {
-        private readonly FlightRepo flightrepo;
+        private readonly IFlight flightrepo;
 
-        public FlightService(FlightRepo flightrepo)
+        public FlightService(IFlight flightrepo)
         {
             this.flightrepo = flightrepo;
         }
+
         public async Task<IEnumerable<Flight>> GetFlightsAsync()
         {
             return await flightrepo.GetFlights();

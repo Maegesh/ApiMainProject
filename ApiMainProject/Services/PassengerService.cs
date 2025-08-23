@@ -1,4 +1,5 @@
-﻿using ApiMainProject.Models;
+﻿using ApiMainProject.Interface;
+using ApiMainProject.Models;
 using ApiMainProject.Repositories;
 using Microsoft.AspNetCore.Mvc;
 
@@ -6,8 +7,8 @@ namespace ApiMainProject.Services
 {
     public class PassengerService
     {
-        private readonly PassengerRepo passengerRepo;
-        public PassengerService(PassengerRepo passengerRepo)
+        private readonly IPassenger passengerRepo;
+        public PassengerService(IPassenger passengerRepo)
         {
             this.passengerRepo = passengerRepo;
         }

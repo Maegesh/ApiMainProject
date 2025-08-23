@@ -1,4 +1,5 @@
-﻿using ApiMainProject.Models;
+﻿using ApiMainProject.Interface;
+using ApiMainProject.Models;
 using ApiMainProject.Repositories;
 using Microsoft.AspNetCore.Mvc;
 
@@ -6,8 +7,8 @@ namespace ApiMainProject.Services
 {
     public class UserService
     {
-        private readonly UserRepo userrepo;
-        public UserService(UserRepo userrepo)
+        private readonly IUser userrepo;
+        public UserService(IUser userrepo)
         {
             this.userrepo = userrepo;
         }

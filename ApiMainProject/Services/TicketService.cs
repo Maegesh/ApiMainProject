@@ -1,4 +1,5 @@
-﻿using ApiMainProject.Models;
+﻿using ApiMainProject.Interface;
+using ApiMainProject.Models;
 using ApiMainProject.Repositories;
 using Microsoft.AspNetCore.Mvc;
 
@@ -6,8 +7,8 @@ namespace ApiMainProject.Services
 {
     public class TicketService
     {
-        private readonly TicketRepo ticketRepo;
-        public TicketService(TicketRepo ticketRepo)
+        private readonly ITicket ticketRepo;
+        public TicketService(ITicket ticketRepo)
         {
             this.ticketRepo = ticketRepo;
         }
